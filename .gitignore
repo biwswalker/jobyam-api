@@ -1,0 +1,8 @@
+/uploads/
+
+/tmp/
+.air.toml
+tmp/build-errors.log
+
+.env
+.env.local
